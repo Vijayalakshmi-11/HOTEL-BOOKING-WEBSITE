@@ -1,5 +1,2 @@
-# Firebase Studio
-
-This is a NextJS starter in Firebase Studio.
-
-To get started, take a look at src/app/page.tsx.
+The Hotel Booking Website with Dynamic Pricing is a full-stack project that enables guests to check room availability, view dynamically calculated pricing, and complete bookings online. It integrates with Google Sheets as the backend database, managing room inventory, seasonal multipliers, special pricing overrides, and confirmed reservations without relying on a traditional database. The system features a React + Tailwind CSS frontend for a responsive and user-friendly interface, and a Node.js + Express backend that provides APIs for availability checks, dynamic pricing calculations, and booking submissions. Users can select check-in/out dates, room type, occupancy, and addons (e.g., breakfast), after which the backend fetches live data from Sheets to calculate real-time rates and store confirmed bookings in the bookings tab. The project is structured into separate folders for the API, frontend web app, and Google Sheets database integration, with deployment options via Netlify/Vercel for the frontend and Render/Railway for the backend. Deliverables include the live website, backend API, structured Google Sheet, GitHub repositories, and supporting documentation.
+Live-Demo url : https://hotel-booking-website-k1yz.vercel.app/
